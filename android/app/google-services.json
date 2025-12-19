@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "823036604936",
+    "project_id": "billboardconnect",
+    "storage_bucket": "billboardconnect.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:823036604936:android:7cfbbf5ff1b61b0a9f17bd",
+        "android_client_info": {
+          "package_name": "com.example.billboards"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "823036604936-p3dtpchfoktgkbtermjd0da68ihfd1ok.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-xlQwz2JR-gC3HDEmbitkqjUGaJLnQ30"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "823036604936-p3dtpchfoktgkbtermjd0da68ihfd1ok.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "823036604936-fcf731qid1hjsceoto6tk1hpo84aqo0n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.billboards"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
